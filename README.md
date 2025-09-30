@@ -20,7 +20,6 @@ pip install -r requirements.txt
 #### Frontend
 
 ```bash
-cd frontend
 npm install
 ```
 
